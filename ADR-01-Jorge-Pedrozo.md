@@ -1,4 +1,4 @@
-# ADR-01: [Título corto de la decisión]
+# ADR-01: Mi App bien CHIDORIS
 
 | Campo  | Valor |
 |--------|-------|
@@ -52,4 +52,4 @@ Menciona al menos:
 
 Un boceto de cómo se estructura tu sistema (draw.io, Mermaid o a mano escaneado)
 
-![Diagrama del sistema]( ./ruta/diagrama-nivel-1.png )
+**EN CONSTRUCCIÓN**
